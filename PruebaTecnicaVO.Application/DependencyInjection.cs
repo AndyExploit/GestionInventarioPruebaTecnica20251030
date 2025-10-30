@@ -1,0 +1,23 @@
+﻿using Microsoft.Extensions.DependencyInjection;
+using PruebaTecnicaVO.Application.UseCases.Interfaces;
+using PruebaTecnicaVO.Application.UseCases;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Text;
+using System.Threading.Tasks;
+using MediatR;
+
+namespace PruebaTecnicaVO.Application
+{
+    public static class DependencyInjection
+    {
+        public static void AddApplication(this IServiceCollection services)
+        {
+            services.AddMediatR(Assembly.GetExecutingAssembly());
+
+            services.AddTransient<IProductoUseCase, ProductoUseCase>();
+        }
+    }
+}
