@@ -20,4 +20,8 @@
     <ProjectReference Include="..\PruebaTecnicaVO.Application\PruebaTecnicaVO.Application.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Documentos\" />
+  </ItemGroup>
+
 </Project>
